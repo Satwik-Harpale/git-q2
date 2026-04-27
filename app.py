@@ -1,11 +1,9 @@
 from flask import Flask
-
 app = Flask(__name__)
 
-@app.route('/')
+@app.route('/About')
 def home():
-
-    return "Hello Flask"
+    return "about page"
 
 
 if __name__ == '__main__':
